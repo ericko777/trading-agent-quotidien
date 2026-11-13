@@ -1,19 +1,12 @@
 {
-  "cash_cad": 496.9833,
+  "cash_cad": 735.1524,
   "positions": {
     "ZAG.TO": {
       "shares": 17.58457,
       "total_cost_cad": 237.04,
       "opened_at": "2026-10-30 14:56:06",
       "avg_price_cad": 13.48,
-      "last_known_val_cad": 239.33
-    },
-    "CGL.TO": {
-      "shares": 8.159269,
-      "total_cost_cad": 250.0,
-      "opened_at": "2026-11-06 15:10:37",
-      "avg_price_cad": 30.64,
-      "last_known_val_cad": 250.0
+      "last_known_val_cad": 236.34
     }
   },
   "history_valuation": [
@@ -76,6 +69,10 @@
     {
       "date": "2026-11-06 15:10:37",
       "total_value_cad": 986.31
+    },
+    {
+      "date": "2026-11-13 15:42:56",
+      "total_value_cad": 971.49
     }
   ],
   "halted": false

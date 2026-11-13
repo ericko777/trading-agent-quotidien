@@ -493,5 +493,38 @@
     },
     "synthese": "Le comité valide l'ouverture d'une première position sur SHOP.TO, qui réunit une survente extrême (RSI 31.7, Z-Score -1.37) et un potentiel de retour à la SMA 20 optimal. L'allocation respecte scrupuleusement la limite réglementaire de 30% du portefeuille en CAD.",
     "reasoning": "SHOP.TO remplit l'ensemble des critères stricts de la stratégie Mean Reversion : Z-Score 20j de -1.37 (<= -1.25), RSI 14 de 31.7 (<= 38.0) et baisse 5 jours de -4.72% (<= -2.0%). Le cours actuel (209.97 CAD) est très significativement en dessous de sa SMA 20 (231.79 CAD). Aucun frais FX n'est encouru car le titre est coté sur le TSX (.TO). Nous engageons le montant maximal autorisé de 299.98 CAD."
+  },
+  {
+    "date": "2026-11-13 15:42:56",
+    "model": "gemini-3.6-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "BUY",
+    "ticker": "CGL.TO",
+    "amount_cad": 300.11,
+    "order_executed": true,
+    "risk_engine_note": "Ordre BUY validé.",
+    "experts": {
+      "operateur": "La position SHOP.TO affiche un PnL latent net de +0.14% (+0.43 CAD), un Z-Score de -0.85 et un RSI de 36.3 ; les conditions de sortie ne sont pas atteintes. CGL.TO présente un Z-Score 20j de -1.74 (sous le seuil de -1.25) et un RSI de 42.2 avec un repli de -4.79% sur 5 jours.",
+      "sceptique": "NVDA affiche un Z-Score de -1.83 mais est un titre US strictement interdit en raison des 3.0% de frais FX aller-retour. CGL.TO est le seul titre canadien (.TO) présentant une vraie anomalie statistique valide sans frais de change.",
+      "visionnaire": "CGL.TO constitue le ressort statistique canadien le plus comprimé avec un Z-Score de -1.74. Le cours actuel de 29.19 CAD offre un potentiel de retour vers la SMA-20 située à 30.35 CAD (+3.98%)."
+    },
+    "synthese": "SHOP.TO est conservé en portefeuille car ses critères de sortie ne sont pas déclenchés. CGL.TO valide un signal d'achat statistique clair sur le marché canadien avec un Z-Score 20j de -1.74, justifiant l'ouverture d'une nouvelle position à hauteur du plafond autorisé.",
+    "reasoning": "1. SHOP.TO : PnL net de +0.14% (objectif TP non atteint à +2.0% et Z-Score à -0.85 sous la SMA-20), la position est donc conservée.\n2. Titres US (ex: NVDA) : Bien que fortement survendus, ils sont formellement exclus en raison de la règle d'exclusivité canadienne (.TO) évitant 3.0% de frais FX.\n3. Opportunité CGL.TO : Z-Score 20j de -1.74 <= -1.25 (seuil de déclenchement d'achat statistique). Achat initié au montant maximum par ligne de 300.11 CAD."
   }
 ]

@@ -1,12 +1,19 @@
 {
-  "cash_cad": 699.9442,
+  "cash_cad": 399.8342,
   "positions": {
     "SHOP.TO": {
       "shares": 1.42868,
       "total_cost_cad": 299.98,
       "opened_at": "2026-11-06 15:10:37",
       "avg_price_cad": 209.97,
-      "last_known_val_cad": 299.98
+      "last_known_val_cad": 300.41
+    },
+    "CGL.TO": {
+      "shares": 10.281261,
+      "total_cost_cad": 300.11,
+      "opened_at": "2026-11-13 15:42:56",
+      "avg_price_cad": 29.19,
+      "last_known_val_cad": 300.11
     }
   },
   "history_valuation": [
@@ -69,6 +76,10 @@
     {
       "date": "2026-11-06 15:10:37",
       "total_value_cad": 999.92
+    },
+    {
+      "date": "2026-11-13 15:42:56",
+      "total_value_cad": 1000.35
     }
   ],
   "halted": false

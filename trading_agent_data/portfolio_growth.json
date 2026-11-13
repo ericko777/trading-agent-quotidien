@@ -6,14 +6,14 @@
       "total_cost_cad": 350.0,
       "opened_at": "2026-10-16 21:43:35",
       "avg_price_cad": 206.56,
-      "last_known_val_cad": 365.47
+      "last_known_val_cad": 374.04
     },
     "ATD.TO": {
       "shares": 4.175177,
       "total_cost_cad": 353.22,
       "opened_at": "2026-11-04 15:37:26",
       "avg_price_cad": 84.6,
-      "last_known_val_cad": 348.13
+      "last_known_val_cad": 346.96
     }
   },
   "history_valuation": [
@@ -76,6 +76,10 @@
     {
       "date": "2026-11-06 15:10:37",
       "total_value_cad": 998.09
+    },
+    {
+      "date": "2026-11-13 15:42:56",
+      "total_value_cad": 1005.5
     }
   ],
   "halted": false
