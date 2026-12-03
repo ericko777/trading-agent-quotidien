@@ -6,7 +6,7 @@
       "total_cost_cad": 353.22,
       "opened_at": "2026-11-04 15:37:26",
       "avg_price_cad": 84.6,
-      "last_known_val_cad": 352.55
+      "last_known_val_cad": 347.29
     }
   },
   "history_valuation": [
@@ -77,6 +77,10 @@
     {
       "date": "2026-12-02 10:42:26",
       "total_value_cad": 1013.75
+    },
+    {
+      "date": "2026-12-03 11:11:19",
+      "total_value_cad": 1008.49
     }
   ],
   "halted": false

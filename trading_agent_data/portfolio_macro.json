@@ -6,14 +6,14 @@
       "total_cost_cad": 237.04,
       "opened_at": "2026-10-30 14:56:06",
       "avg_price_cad": 13.48,
-      "last_known_val_cad": 235.81
+      "last_known_val_cad": 235.63
     },
     "CGL.TO": {
       "shares": 9.140768,
       "total_cost_cad": 250.0,
       "opened_at": "2026-12-02 10:42:26",
       "avg_price_cad": 27.35,
-      "last_known_val_cad": 250.0
+      "last_known_val_cad": 258.23
     }
   },
   "history_valuation": [
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-02 10:42:26",
       "total_value_cad": 970.96
+    },
+    {
+      "date": "2026-12-03 11:11:19",
+      "total_value_cad": 979.01
     }
   ],
   "halted": false

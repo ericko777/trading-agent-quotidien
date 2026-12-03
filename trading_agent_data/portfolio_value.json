@@ -6,21 +6,21 @@
       "total_cost_cad": 300.0,
       "opened_at": "2026-10-16 21:43:35",
       "avg_price_cad": 280.0101,
-      "last_known_val_cad": 287.18
+      "last_known_val_cad": 284.7
     },
     "VFV.TO": {
       "shares": 1.561687,
       "total_cost_cad": 300.0,
       "opened_at": "2026-10-16 22:08:42",
       "avg_price_cad": 192.1,
-      "last_known_val_cad": 291.61
+      "last_known_val_cad": 292.74
     },
     "XEQT.TO": {
       "shares": 6.216652,
       "total_cost_cad": 277.76,
       "opened_at": "2026-11-03 15:21:35",
       "avg_price_cad": 44.68,
-      "last_known_val_cad": 276.64
+      "last_known_val_cad": 277.82
     }
   },
   "history_valuation": [
@@ -95,6 +95,10 @@
     {
       "date": "2026-12-02 10:42:26",
       "total_value_cad": 952.88
+    },
+    {
+      "date": "2026-12-03 11:11:19",
+      "total_value_cad": 952.71
     }
   ],
   "halted": false

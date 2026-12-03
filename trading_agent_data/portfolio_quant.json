@@ -1,14 +1,6 @@
 {
-  "cash_cad": 686.2417,
-  "positions": {
-    "CGL.TO": {
-      "shares": 10.281261,
-      "total_cost_cad": 300.11,
-      "opened_at": "2026-11-13 15:42:56",
-      "avg_price_cad": 29.19,
-      "last_known_val_cad": 281.19
-    }
-  },
+  "cash_cad": 976.6873,
+  "positions": {},
   "history_valuation": [
     {
       "date": "2026-10-16 21:43:35",
@@ -77,6 +69,10 @@
     {
       "date": "2026-12-02 10:42:26",
       "total_value_cad": 967.43
+    },
+    {
+      "date": "2026-12-03 11:11:19",
+      "total_value_cad": 976.69
     }
   ],
   "halted": false
