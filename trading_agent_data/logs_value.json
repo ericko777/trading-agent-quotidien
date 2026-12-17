@@ -625,5 +625,38 @@
     },
     "synthese": "Le portefeuille est majoritairement composé de lignes solides (VFV.TO, XEQT.TO) et de fondamentaux de qualité supérieure. Bien que RY.TO flirte avec le seuil d'invalidation (-5.10%), sa survente extrême (RSI 25.1) et la solidité fondamentale de la banque militent pour un maintien de la position sans précipitation.",
     "reasoning": "La stratégie 'Fundamental Value Compounder' privilégie l'horizon à long terme et l'inaction disciplinée face à la volatilité de marché. RY.TO atteint -5.10% de PnL net, ce qui active techniquement la règle d'invalidation, mais la conjoncture baissière globale et le ratio de rendement sur capitaux propres (ROE 16.21%) combiné à une valorisation faible (PER forward 14.88) justifient de conserver la position actuelle (HOLD) pour éviter de vendre au plus bas d'un mouvement de panique sectoriel. Aucune action d'achat n'est possible avec seulement 97.45 CAD de liquidités."
+  },
+  {
+    "date": "2026-12-17 13:45:38",
+    "model": "gemini-3.6-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "SELL",
+    "ticker": "RY.TO",
+    "amount_cad": 276.99,
+    "order_executed": true,
+    "risk_engine_note": "Ordre SELL validé (PnL latent net vérifié : -7.67%).",
+    "experts": {
+      "operateur": "RY.TO présente un PnL latent net de -7.67% (-23.01 CAD), ce qui franchit le seuil d'invalidation stratégique fixé à -5.0%. Sa valeur nette actuelle s'élève à 276.99 CAD. VFV.TO (-4.08%) et XEQT.TO (-2.08%) restent dans les tolérances autorisées.",
+      "sceptique": "La règle de gestion des risques est absolue : tout titre chutant en dessous de -5.0% de PnL latent net doit être immédiatement liquidé pour préserver le capital, malgré les fondamentaux solides de la Banque Royale.",
+      "visionnaire": "La liquidation de RY.TO permet de couper une perte qui s'aggrave et de libérer 276.99 CAD de liquidités pour se recharger ultérieurement sur des opportunités Value à très forte marge de sécurité."
+    },
+    "synthese": "La position sur RY.TO enregistre une perte latente nette de -7.67%, ce qui dépasse le seuil maximal de perte autorisé de -5.0%. En application stricte des règles de sortie, la position doit être intégralement clôturée. Les positions VFV.TO et XEQT.TO sont maintenues.",
+    "reasoning": "Selon les règles fondamentales de la stratégie, toute position affichant un unrealized_pnl_net_pct inférieur à -5.0% déclenche une invalidation automatique de la thèse d'investissement. RY.TO affiche un unrealized_pnl_net_pct de -7.67% (prix moyen d'achat 280.01 CAD vs prix actuel 258.53 CAD). Par discipline stricte, la totalité de la ligne (276.99 CAD) est vendue."
   }
 ]

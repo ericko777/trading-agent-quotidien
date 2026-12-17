@@ -1,6 +1,14 @@
 {
-  "cash_cad": 976.6873,
-  "positions": {},
+  "cash_cad": 683.6773,
+  "positions": {
+    "TD.TO": {
+      "shares": 1.891363,
+      "total_cost_cad": 293.01,
+      "opened_at": "2026-12-17 13:45:38",
+      "avg_price_cad": 154.92,
+      "last_known_val_cad": 293.01
+    }
+  },
   "history_valuation": [
     {
       "date": "2026-10-16 21:43:35",
@@ -72,6 +80,10 @@
     },
     {
       "date": "2026-12-03 11:11:19",
+      "total_value_cad": 976.69
+    },
+    {
+      "date": "2026-12-17 13:45:38",
       "total_value_cad": 976.69
     }
   ],

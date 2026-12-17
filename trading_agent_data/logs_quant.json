@@ -592,5 +592,38 @@
     },
     "synthese": "Exécution impérative du stop-loss sur CGL.TO suite à une perte latente de -3.22%, dépassant le seuil de -2.5%. Liquidation totale de la position pour 290.45 CAD.",
     "reasoning": "La position CGL.TO accumule une perte latente de -3.22% net (-9.66 CAD), franchissant la limite stricte de stop-loss déterministe fixée à -2.5%. La stratégie impose de couper immédiatement les positions perdantes pour protéger le capital. Nous vendons l'intégralité de la position (10.2813 actions) pour une valeur nette de 290.45 CAD."
+  },
+  {
+    "date": "2026-12-17 13:45:38",
+    "model": "gemini-3.7-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "BUY",
+    "ticker": "TD.TO",
+    "amount_cad": 293.01,
+    "order_executed": true,
+    "risk_engine_note": "Montant BUY plafonné par le Risk Manager de 293.01$ à 293.01$ CAD (limite de concentration/réserve).",
+    "experts": {
+      "operateur": "Portefeuille vierge à 100% de liquidités (976.69 $ CAD). Sur TD.TO, nous mesurons un z_score_20j de -1.30 et un rsi_14 de 26.5, sous la sma_20 de 161.01 CAD (cours à 154.92 CAD). Le respect de la limite de 30% impose une allocation maximale de 293.01 $ CAD.",
+      "sceptique": "Le filtre anti-bruit est validé : le z-score est inférieur à -1.25 et le RSI est tombé en survente sévère (< 30). CSU.TO présente un Z-Score plus bas (-1.85) mais son prix de 2817.26 CAD dépasse notre capital total ; TD.TO est l'anomalie liquide canadienne la plus propre sans frais FX.",
+      "visionnaire": "TD.TO est un ressort statistique comprimé à l'extrême (RSI 26.5). La cible de retour vers la moyenne mobile à 20 jours (sma_20 à 161.01 CAD) représente un potentiel théorique de +3.93%, ce qui s'aligne exactement sur l'objectif de capture de +2.0% à +3.5%."
+    },
+    "synthese": "Le comité valide à l'unanimité l'achat de TD.TO. Le titre présente une survente statistique prononcée (RSI 26.5, Z-score -1.30) respectant tous les critères de Simons sans exposition aux frais de change.",
+    "reasoning": "Aucune position n'est actuellement ouverte. En examinant l'univers liquide canadien à 0% de frais (.TO), TD.TO déclenche le signal d'achat statistique le plus probant : z_score_20j = -1.30 (<= -1.25), rsi_14 = 26.5 (<= 38.0) et variation_5j_pct = -2.82% (<= -2.0%). Le cours actuel (154.92 CAD) offre un écart de -3.78% par rapport à sa sma_20 (161.01 CAD), ce qui permet d'envisager une sortie avec prise de profit dès le retour vers la moyenne (+2.0% à +3.5%). L'allocation est strictement calibrée au plafond réglementaire de 30% du portefeuille, soit 293.01 CAD."
   }
 ]

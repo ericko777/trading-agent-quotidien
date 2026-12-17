@@ -592,5 +592,38 @@
     },
     "synthese": "La position actuelle sur ATD.TO reste saine avec un PnL latent de -1.68%, bien au-dessus du seuil de stop-loss de -3.5%. En l'absence de signal de cassure valide et conforme aux critères fondamentaux sur les leaders canadiens sans frais, la stratégie de prudence l'emporte avec un maintien de la position actuelle.",
     "reasoning": "L'analyse quantitative montre que notre unique position ATD.TO possède un unrealized_pnl_net_pct de -1.68%, ce qui interdit toute vente selon les règles strictes de sortie (la borne minimale de +2.5% n'étant pas atteinte pour une prise de profit et le seuil de -3.5% n'étant pas franchi pour le stop-loss). Concernant les opportunités d'achat, aucun titre canadien qualifié (SHOP.TO, CSU.TO, DOL.TO, ATD.TO) ne se trouve dans la zone requise de breakout (-2.0% à 0.0% du plus haut à 20 jours avec une variation sur 5 jours positive et soutenue). TSLA montre une configuration technique de breakout, mais ses fondamentaux affichent une croissance négative (-0.2% de revenue growth) et des frais FX de 3% pénalisent le rendement net attendu dans un marché globalement en régime Risk-Off. Par conséquent, la décision optimale dictée par la discipline CANSLIM est le statu quo."
+  },
+  {
+    "date": "2026-12-17 13:45:38",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "La position ATD.TO affiche un unrealized_pnl_net_pct exact de +0.18% (gain net de 0.63 CAD), ce qui est bien loin du stop-loss à -3.5% et du seuil minimal de prise de profit (+5.0%). Le titre représente déjà 34.9% du portefeuille, atteignant la limite stricte de 35% (355.27 CAD). Aucune action de sortie ni de renfort n'est permise sur ATD.TO.",
+      "sceptique": "Aucune opportunité ne satisfait les critères rigoureux d'entrée CANSLIM. Les géants américains (NVDA, MSFT, AAPL, TSLA) sont tous sous leur SMA 20 ou éloignés de plus de 8% de leur plus haut 20j, en plus d'imposer 3% de frais FX aller-retour. SHOP.TO a déjà couru (+13.78% sur 5j) avec un volume anémique de 0.34 et un repli à -3.17% de son sommet 20j, hors du corridor requis [-2.0%, 0.0%]. Poursuivre le marché ici serait une erreur.",
+      "visionnaire": "Bien que SHOP.TO présente des fondamentaux explosifs (chiffre d'affaires +31.6%, bénéfices +79.5%), la configuration technique immédiate requiert une consolidation saine avant une véritable cassure au-dessus des plus hauts récents avec volume d'institutionnels. La discipline commande de conserver notre trésorerie intacte (661.20 CAD) en attendant le setup parfait."
+    },
+    "synthese": "Le comité d'experts confirme le maintien strict de la position ATD.TO dont la rentabilité nette est neutre (+0.18%). Aucun titre de croissance disponible ne réunit les critères de breakout technique au-dessus de sa SMA 20 avec volume et proximité immédiate du sommet 20 jours. La posture optimale est de rester liquide et patient.",
+    "reasoning": "Vérification des règles CANSLIM Growth Breakout : 1) ATD.TO est en portefeuille avec un unrealized_pnl_net_pct de +0.18%, loin du stop-loss (-3.5%) et de l'objectif de vente (+5.0%). Interdiction formelle de vendre une position gagnante à moins de +2.5%. 2) Analyse des candidats à l'achat : SHOP.TO affiche une distance au plus haut 20j de -3.17% (critère requis : -2.0% à 0.0%) et un volume relatif faible (0.34) ; CSU.TO et DOL.TO sont nettement sous leurs moyennes mobiles et/ou en baisse ; les valeurs US (NVDA, MSFT, AAPL, TSLA) sont largement sous leurs sommets 20j (distances de -8.5% à -19.8%) et ne justifient en rien les 3% de frais FX. Aucun signal de cassure n'étant validé, la règle impose un HOLD rigoureux."
   }
 ]
