@@ -625,5 +625,38 @@
     },
     "synthese": "Le comité valide à l'unanimité l'achat de TD.TO. Le titre présente une survente statistique prononcée (RSI 26.5, Z-score -1.30) respectant tous les critères de Simons sans exposition aux frais de change.",
     "reasoning": "Aucune position n'est actuellement ouverte. En examinant l'univers liquide canadien à 0% de frais (.TO), TD.TO déclenche le signal d'achat statistique le plus probant : z_score_20j = -1.30 (<= -1.25), rsi_14 = 26.5 (<= 38.0) et variation_5j_pct = -2.82% (<= -2.0%). Le cours actuel (154.92 CAD) offre un écart de -3.78% par rapport à sa sma_20 (161.01 CAD), ce qui permet d'envisager une sortie avec prise de profit dès le retour vers la moyenne (+2.0% à +3.5%). L'allocation est strictement calibrée au plafond réglementaire de 30% du portefeuille, soit 293.01 CAD."
+  },
+  {
+    "date": "2026-12-18 13:31:12",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "BUY",
+    "ticker": "CSU.TO",
+    "amount_cad": 290.0,
+    "order_executed": true,
+    "risk_engine_note": "Ordre BUY validé.",
+    "experts": {
+      "operateur": "TD.TO affiche un PnL latent net de +0.76% avec un z_score de -0.95 et un RSI de 30.5; les conditions de vente (+2.0% ou z_score >= +0.2) ne sont pas atteintes, la position est donc maintenue. Sur le marche, CSU.TO valide formellement les filtres d'entree avec un z_score_20j de -1.47 (seuil <= -1.25) et un RSI_14 de 31.5 (seuil <= 38.0). Le cash disponible s'eleve a 683.68 CAD et le plafond de risque par position est de 293.67 CAD (30% de 978.90 CAD).",
+      "sceptique": "RY.TO ne franchit pas le seuil strict de z-score avec -1.23, tandis que DOL.TO garde un RSI tiede a 47.2. CSU.TO a subi une baisse de -3.68% sur 5 jours mais montre un premier rebond de +0.94% aujourd'hui, confirmant l'amorce d'un retour a l'equilibre plutot qu'une rupture structurelle. Le risque de couteau qui tombe est statistiquement attenue.",
+      "visionnaire": "CSU.TO constitue l'anomalie statistique par excellence sur la cote canadienne : ecart de plus de 6.2% sous sa sma_20 (2838.80 CAD contre 3028.85 CAD) sans aucun frais de change FX. Le potentiel de retour a la moyenne depasse largement les +3.0% cibles par la strategie Simons."
+    },
+    "synthese": "TD.TO est conserve conformement au plan de trading. CSU.TO presente une rare survente statistique severe (Z-Score -1.47, RSI 31.5) sur un titre ultra-liquide en CAD; nous allouons 290.00 CAD pour exploiter ce retour vers la sma_20.",
+    "reasoning": "TD.TO ne valide ni le take-profit (gain latent de +0.76% inferieur a +2.0%, prix sous sma_20) ni le stop-loss (-2.5%). Cote opportunites, CSU.TO satisfait simultanement aux criteres stricts de survente statistique (z_score_20j <= -1.25 et rsi_14 <= 38.0). Un achat de 290.00 CAD respecte strictement la taille maximale autorisee de 293.67 CAD et le solde de cash disponible de 683.68 CAD, sans aucun frais de conversion de devise."
   }
 ]

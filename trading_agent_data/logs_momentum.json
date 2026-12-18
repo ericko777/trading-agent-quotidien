@@ -658,5 +658,38 @@
     },
     "synthese": "Aucun titre surveillé ne valide les critères d'entrée stricts de suivi de tendance. Les positions existantes sur DOL.TO (+4.32%) et ATD.TO (+0.18%) demeurent profitables et n'ont atteint ni leur stop ni leur objectif de prise de profit.",
     "reasoning": "1) Analyse des sorties : DOL.TO a un gain net latent de +4.32%, loin du seuil de stop-loss (-3.5%) et en deçà du seuil de prise de profit (+6.0%). Son cours (219.23 CAD) est à peine sous sa SMA20 (222.80 CAD, soit -1.60%), ce qui est dans la marge de fluctuation normale (ATR à 2.25%) avec une SMA20 toujours au-dessus de la SMA50 (214.85 CAD). ATD.TO affiche +0.18%, évolue au-dessus de sa SMA20 (84.49 CAD) et conserve une tendance haussière intacte. Aucune règle de vente n'est déclenchée. 2) Analyse des entrées : Aucun titre de l'univers ne remplit l'ensemble des conditions (tendance SMA20 > SMA50, cours > SMA20, 20j > +3%, 5j > +1.5%, RSI [52-74]). Conformément à la règle de discipline absolue, l'inaction est requise."
+  },
+  {
+    "date": "2026-12-18 13:31:12",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "Portefeuille à 1013.46 CAD avec 391.69 CAD de liquidités (38.6%). Les deux positions ouvertes sont rentables : DOL.TO affiche un unrealized_pnl_net_pct de +4.49% (313.48 CAD, soit 30.9% du portefeuille) et ATD.TO affiche +2.77% (308.30 CAD, soit 30.4% du portefeuille). Aucune position n'atteint le seuil de stop-loss (-3.5%) ni l'objectif de prise de profit (+6.0%). Aucun renforcement d'ATD.TO n'est possible sans violer le plafond strict de 35% (354.71 CAD).",
+      "sceptique": "Aucun candidat à l'achat ne remplit l'intégralité de nos critères stricts. SHOP.TO affiche une SMA20 inférieure à la SMA50 et un RSI de surachat prohibitif à 80.2. Les indices VFV.TO et XEQT.TO demeurent sous leur SMA50 (tendance baissière de fond). Les valeurs américaines (TSLA, NVDA, AAPL, MSFT) échouent toutes au filtre FX renforcé (+8% sur 20j et volume relatif > 1.1).",
+      "visionnaire": "ATD.TO valide notre thèse de momentum avec une reprise nette (+2.21% sur 1j, +1.58% sur 5j, +6.68% sur 20j) au-dessus de sa SMA20. DOL.TO stabilise son support (+0.77% sur 1j) en restant largement au-dessus de sa SMA50 (215.44). La dynamique de marché globale est favorable, mais la discipline impose d'attendre une configuration d'entrée conforme à 100% sur un troisième titre avant de déployer le cash restant."
+    },
+    "synthese": "Nos positions actuelles (DOL.TO et ATD.TO) demeurent positives et dans leurs canaux de tolérance sans déclencher de signal de sortie. Aucun nouveau titre sur le marché ne valide l'ensemble des critères d'entrée quantitatifs. La discipline du Trend Following impose donc de maintenir le portefeuille inchangé.",
+    "reasoning": "Vérification des positions ouvertes : DOL.TO enregistre un unrealized_pnl_net_pct de +4.49% (en dessous du seuil de prise de profit de +6.0% et bien au-dessus du stop de -3.5% ; son léger écart sous la SMA20 est contrebalancé par le rebond quotidien de +0.77% au-dessus de la SMA50). ATD.TO affiche un unrealized_pnl_net_pct de +2.77% en pleine confirmation de tendance (prix > SMA20, SMA20 > SMA50). Vérification des opportunités d'achat : ATD.TO satisfait les indicateurs techniques mais est déjà alloué à 30.4% (une allocation supplémentaire violerait la limite de 35% par ligne). SHOP.TO est invalidé par tendance_sma20_sup_sma50=false et rsi_14=80.2 (>74). Les titres US ne remplissent pas la condition de surperformance requise (>+8.0% sur 20j et volume relatif > 1.1) pour absorber les frais FX de 3.0% aller-retour. Aucun nouvel achat n'étant conforme, la décision optimale et rigoureuse est HOLD."
   }
 ]

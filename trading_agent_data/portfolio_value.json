@@ -1,19 +1,26 @@
 {
-  "cash_cad": 374.4327,
+  "cash_cad": 94.0727,
   "positions": {
     "VFV.TO": {
       "shares": 1.561687,
       "total_cost_cad": 300.0,
       "opened_at": "2026-10-16 22:08:42",
       "avg_price_cad": 192.1,
-      "last_known_val_cad": 287.76
+      "last_known_val_cad": 291.8
     },
     "XEQT.TO": {
       "shares": 6.216652,
       "total_cost_cad": 277.76,
       "opened_at": "2026-11-03 15:21:35",
       "avg_price_cad": 44.68,
-      "last_known_val_cad": 271.98
+      "last_known_val_cad": 274.53
+    },
+    "RY.TO": {
+      "shares": 1.083433,
+      "total_cost_cad": 280.36,
+      "opened_at": "2026-12-18 13:31:12",
+      "avg_price_cad": 258.77,
+      "last_known_val_cad": 280.36
     }
   },
   "history_valuation": [
@@ -96,6 +103,10 @@
     {
       "date": "2026-12-17 13:45:38",
       "total_value_cad": 934.17
+    },
+    {
+      "date": "2026-12-18 13:31:12",
+      "total_value_cad": 940.76
     }
   ],
   "halted": false
