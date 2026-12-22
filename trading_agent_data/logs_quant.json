@@ -658,5 +658,38 @@
     },
     "synthese": "TD.TO est conserve conformement au plan de trading. CSU.TO presente une rare survente statistique severe (Z-Score -1.47, RSI 31.5) sur un titre ultra-liquide en CAD; nous allouons 290.00 CAD pour exploiter ce retour vers la sma_20.",
     "reasoning": "TD.TO ne valide ni le take-profit (gain latent de +0.76% inferieur a +2.0%, prix sous sma_20) ni le stop-loss (-2.5%). Cote opportunites, CSU.TO satisfait simultanement aux criteres stricts de survente statistique (z_score_20j <= -1.25 et rsi_14 <= 38.0). Un achat de 290.00 CAD respecte strictement la taille maximale autorisee de 293.67 CAD et le solde de cash disponible de 683.68 CAD, sans aucun frais de conversion de devise."
+  },
+  {
+    "date": "2026-12-22 15:06:30",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "SELL",
+    "ticker": "CSU.TO",
+    "amount_cad": 280.4,
+    "order_executed": true,
+    "risk_engine_note": "Ordre SELL validé (PnL latent net vérifié : -3.31%).",
+    "experts": {
+      "operateur": "La position CSU.TO affiche un PnL latent net de -3.31% (prix 2744.84 CAD vs coût moyen 2838.80 CAD, perte nette de -9.60 CAD), ce qui franchit notre seuil strict de Stop-Loss statistique de -2.50%. TD.TO est stable à -0.05% (Z-Score -0.98, RSI 20.5) et reste sous observation.",
+      "sceptique": "La règle de gestion du risque de Simons ne négocie pas avec les dérives statistiques. Même si l'anomalie de CSU.TO semble séduisante à long terme, le franchissement du stop-loss à -3.31% impose la liquidation immédiate pour neutraliser le risque de traîne.",
+      "visionnaire": "Bien que le RSI de CSU.TO soit à 17.4 et le Z-Score à -1.72, le momentum baissier s'est accéléré (-5.30% sur 5j). En liquidant CSU.TO, nous récupérons 280.40 CAD de liquidités pour redéployer notre capital dès qu'une configuration stabilisée se présentera."
+    },
+    "synthese": "Déclenchement du stop-loss statistique impératif sur CSU.TO suite à un repli de -3.31% sous le seuil maximal toléré de -2.50%. La position TD.TO reste en cours selon les paramètres prévus.",
+    "reasoning": "Selon les règles d'arbitrage statistique définies, toute position en portefeuille présentant un 'unrealized_pnl_net_pct' <= -2.5% doit faire l'objet d'une vente 'SELL' immédiate et sans condition. CSU.TO affiche actuellement un recul net de -3.31% (-9.60 CAD). L'exécution disciplinée du stop-loss protège le capital contre le creusement des pertes. Nous liquidons l'intégralité de la ligne CSU.TO d'une valeur de 280.40 CAD."
   }
 ]

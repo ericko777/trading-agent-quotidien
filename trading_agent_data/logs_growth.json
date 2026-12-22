@@ -658,5 +658,38 @@
     },
     "synthese": "Le comité s'accorde sur un statu quo rigoureux. ATD.TO progresse favorablement (+2.77% net) sans déclencher d'ordre de vente, tandis qu'aucun nouveau titre de croissance ne valide l'ensemble des critères d'entrée CANSLIM.",
     "reasoning": "La position ATD.TO présente un unrealized_pnl_net_pct de +2.77%, ce qui est inférieur au seuil de prise de bénéfice (+5.0%) et bien au-dessus du stop-loss (-3.5%). Du côté des achats potentiels, SHOP.TO affiche une distance_plus_haut_20j_pct de -2.77%, ce qui ne satisfait pas la condition stricte [-2.0%, 0.0%]. Les autres valeurs de croissance (CSU.TO, DOL.TO, NVDA, AAPL, MSFT, TSLA) sont également trop éloignées de leurs plus hauts à 20 jours. L'inaction disciplinée étant prescrite en l'absence de configuration conforme, le maintien des positions s'impose."
+  },
+  {
+    "date": "2026-12-22 15:06:30",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "BUY",
+    "ticker": "SHOP.TO",
+    "amount_cad": 350.0,
+    "order_executed": true,
+    "risk_engine_note": "Ordre BUY validé.",
+    "experts": {
+      "operateur": "La position ATD.TO affiche un unrealized_pnl_net_pct de +3.16% (+11.15 CAD), ce qui se situe entre le stop-loss de -3.5% et l'objectif de prise de profit de +5.0% : maintien absolu. Le cash disponible est de 661.20 CAD et la limite de taille par ligne est de 358.95 CAD (35% de 1025.57 CAD). Un achat de SHOP.TO à 350.00 CAD respecte parfaitement ces contraintes et n'engendre aucun frais FX.",
+      "sceptique": "SHOP.TO présente un volume relatif 20j faible à 0.28 et un RSI à 79.7, ce qui invite à la prudence face au risque d'essoufflement à court terme. Cependant, le titre est canadien (0% de frais de change, évitant le pénalisant 3% aller-retour des valeurs US) et bénéficie d'une croissance fondamentale explosive qui compense le faible volume généralisé du marché.",
+      "visionnaire": "SHOP.TO est le candidat CANSLIM parfait : croissance du chiffre d'affaires de +31.6% (>10%) et des bénéfices de +79.5% (>12%), distance au plus haut à 20 jours de -1.77% (dans la zone cible [-2.0%, 0.0%]), cours au-dessus de la SMA 20 (249.69 contre 218.90) et variation sur 5 jours de +2.77% (>+2.0%). C'est le breakout de leader à saisir."
+    },
+    "synthese": "ATD.TO est conservée avec un gain net de +3.16%, sans signal de sortie. Le comité valide l'ouverture d'une position sur SHOP.TO, seul leader de croissance canadien validant tous les critères stricts de breakout CANSLIM à 0% de frais de conversion.",
+    "reasoning": "1. Position existante : ATD.TO a un unrealized_pnl_net_pct de +3.16%, au-dessus du plancher de non-vente (+2.5%) mais en deçà de la cible de prise de profit (+5.0%), et loin du stop-loss (-3.5%). La position est donc maintenue inchangée.\n2. Sélection d'achat : SHOP.TO satisfait l'intégralité des critères quantitatifs d'entrée : croissance CA YoY de 31.6% (> 10%), croissance BPA YoY de 79.5% (> 12%), distance au plus haut 20j de -1.77% (compris entre -2.0% et 0.0%), cours au-dessus de la SMA 20 (249.69 > 218.90), et variation 5j de +2.77% (> +2.0%).\n3. Dimensionnement : Portefeuille à 1025.57 CAD avec 661.20 CAD de liquidités. L'allocation de 350.00 CAD respecte rigoureusement le plafond réglementaire de 35% (358.95 CAD) sans frais FX (titre coté en CAD)."
   }
 ]
