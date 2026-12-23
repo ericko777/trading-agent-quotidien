@@ -724,5 +724,38 @@
     },
     "synthese": "Le comité valide à l'unanimité le déclenchement du stop-loss de tendance sur DOL.TO, dont le cours de 217.74 CAD est sous la SMA20 de 222.20 CAD avec une variation 5j de -2.34%. Aucun titre du marché ne validant les critères d'entrée sans surachat extrême, aucun achat n'est effectué et les liquidités sont préservées.",
     "reasoning": "Application stricte de la Règle 4 (Sortie) : Bien que DOL.TO conserve un gain latent positif (unrealized_pnl_net_pct de +3.61%), son prix actuel (217.74 CAD) est passé nettement sous sa SMA20 (222.20 CAD) et sa variation sur 5 jours est négative (-2.34%). Cette dégradation technique active la clause de stop-loss de tendance de notre stratégie systématique. Côté achats, SHOP.TO est rejeté en raison d'un RSI à 79.7 (> 74), ATD.TO n'atteint pas le momentum 5j requis (+1.39% vs +1.5% exigé), et les titres US ne dépassent pas le seuil de rentabilité des frais FX (+8.0% sur 20j). La position DOL.TO est donc entièrement liquidée pour 310.84 CAD."
+  },
+  {
+    "date": "2026-12-23 14:45:12",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "La position ATD.TO affiche un unrealized_pnl_net_pct de +3.89% (+11.67 CAD), sous le seuil de prise de profit (+6.0%) et bien au-dessus du stop-loss (-3.5%). Son poids actuel est de 30.7% (311.67 CAD), ce qui interdit tout renfort car le plafond de 35% (354.97 CAD) serait franchi. Aucun titre US ne respecte les conditions d'exemption de frais FX (+8.0% sur 20j et volume relatif > 1.1).",
+      "sceptique": "SHOP.TO présente une belle dynamique (+35.42% sur 20j), mais son RSI 14 est à 81.2, ce qui viole formellement notre filtre strict interdisant tout achat au-dessus de 74. De plus, la majorité des autres titres sont sous leur SMA20 ou en tendance baissière (tendance_sma20_sup_sma50 est false). Aucun achat n'est acceptable aujourd'hui.",
+      "visionnaire": "Bien que SHOP.TO affiche le momentum le plus puissant, notre système quantitatif exige une discipline de fer pour éviter les sommets de surachat. ATD.TO poursuit son mouvement haussier au-dessus de sa SMA20 (87.89 contre 85.06) avec une progression régulière. Laisser courir le gain est la meilleure décision stratégique."
+    },
+    "synthese": "Le comité convient à l'unanimité de maintenir la position sur ATD.TO dont la tendance reste saine (+3.89%). Aucun autre titre du marché ne valide l'intégralité des filtres de momentum sans tomber dans le surachat extrême.",
+    "reasoning": "Vérification des critères de sortie sur ATD.TO : unrealized_pnl_net_pct = +3.89%, ni le stop (-3.5%) ni le take-profit (+6.0%) ne sont déclenchés, et le cours évolue au-dessus de la SMA20. Côté achats, SHOP.TO remplit les critères de tendance mais échoue sur le RSI (81.2 > 74), tandis que les valeurs US ne qualifient pas les seuils de compensation des frais de change. La position existante est conservée et le cash préservé."
   }
 ]

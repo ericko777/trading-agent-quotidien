@@ -691,5 +691,38 @@
     },
     "synthese": "Déclenchement du stop-loss statistique impératif sur CSU.TO suite à un repli de -3.31% sous le seuil maximal toléré de -2.50%. La position TD.TO reste en cours selon les paramètres prévus.",
     "reasoning": "Selon les règles d'arbitrage statistique définies, toute position en portefeuille présentant un 'unrealized_pnl_net_pct' <= -2.5% doit faire l'objet d'une vente 'SELL' immédiate et sans condition. CSU.TO affiche actuellement un recul net de -3.31% (-9.60 CAD). L'exécution disciplinée du stop-loss protège le capital contre le creusement des pertes. Nous liquidons l'intégralité de la ligne CSU.TO d'une valeur de 280.40 CAD."
+  },
+  {
+    "date": "2026-12-23 14:45:12",
+    "model": "gemini-3.7-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "BUY",
+    "ticker": "CSU.TO",
+    "amount_cad": 290.0,
+    "order_executed": true,
+    "risk_engine_note": "Ordre BUY validé.",
+    "experts": {
+      "operateur": "Position TD.TO : pnl latent net de +1.07% (objectif +2.0% non atteint, stop à -2.5% non touché), cours à 156.57 CAD pour une sma_20 à 159.65 CAD (z_score de -0.65). On conserve TD.TO. Côté opportunités, CSU.TO présente un z_score de -1.56 et un rsi_14 de 18.0. La taille maximale d'une ligne est de 291.06 CAD avec 674.08 CAD de cash disponible.",
+      "sceptique": "CSU.TO affiche un repli marqué de -4.36% sur 5 jours et -10.93% sur 20 jours. Toutefois, ce n'est pas du simple bruit : les seuils de survente extrême sont pleinement validés (RSI à 18.0 et Z-Score à -1.56), avec des fondamentaux robustes (ROE 24.2%, P/E forward de 14.41). Le risque de baisse supplémentaire est limité par ces niveaux de compression.",
+      "visionnaire": "CSU.TO représente le ressort statistique idéal recherché par le modèle de Simons. Largement décroché sous sa sma_20 (2996.30 CAD vs 2772.25 CAD), le potentiel de retour vers la moyenne offre un rebond rapide bien supérieur à nos cibles usuelles de +2.0% à +3.5% à 0% de frais."
+    },
+    "synthese": "Le comité valide la conservation de TD.TO dont l'objectif de retour à la moyenne est en cours (+1.07%). Parallèlement, CSU.TO affiche une anomalie statistique rare avec un Z-Score de -1.56 et un RSI de 18.0, justifiant une entrée calibrée sous le plafond de risque.",
+    "reasoning": "La ligne TD.TO progresse conformément à la stratégie avec un gain latent net de +1.07%, encore en deçà du seuil de prise de profit (+2.0% ou z_score >= +0.2) et éloignée du stop-loss (-2.5%). Du côté du flux de marché, CSU.TO déclenche formellement le signal d'achat statistique (z_score_20j <= -1.25 et rsi_14 <= 38.0). Les frais de change sont nuls (titre .TO). En respectant la contrainte stricte de 30% par position (291.06 CAD max), nous allouons 290.00 CAD à l'achat fractionné de CSU.TO."
   }
 ]

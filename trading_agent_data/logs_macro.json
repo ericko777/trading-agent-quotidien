@@ -691,5 +691,38 @@
     },
     "synthese": "Le portefeuille est parfaitement équilibré selon les préceptes All-Weather pour absorber le régime neutre actuel avec des taux à 5.02%. Aucun seuil de prise de profit (+4.5%) ni de stop-loss (-4.0%) n'est atteint. La discipline impose le maintien des positions et la préservation des liquidités.",
     "reasoning": "La structure du portefeuille (3 lignes diversifiées : VFV.TO, CGL.TO, ZAG.TO) respecte les contraintes de diversification (2 à 4 lignes, max 50% par FNB). L'environnement macroéconomique affiche un VIX à 17.62 mais une tendance 'NEUTRE / SÉLECTIVE' et un taux 10 ans US contraignant à 5.02%. Aucun seuil quantitatif de sortie (+4.5% ou -4.0%) n'est déclenché (ZAG: +0.37%, CGL: -1.46%, VFV: -0.34%). Conformément à la règle de rotation tactique mesurée, l'inaction disciplinée et la conservation du cash disponible sont la décision optimale."
+  },
+  {
+    "date": "2026-12-23 14:45:12",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "Les seuils de prise de profit (+4,5%) ou de stop-loss (-4,0%) ne sont atteints sur aucune position : VFV.TO affiche +0,54%, ZAG.TO +0,45% et CGL.TO -1,06%. Les pondérations respectent les plafonds (VFV à 31,0%, ZAG à 24,5%, CGL à 25,4%, toutes bien inférieures à la limite FNB de 50%). Le solde de trésorerie s'établit à 185,15 $ CAD sans frais FX subis.",
+      "sceptique": "Bien que le VIX soit modéré à 15,86, le taux US à 10 ans reste élevé à 5,03% et la largeur de marché est faible avec seulement 42,9% de titres au-dessus de leur moyenne à 20 jours. La tendance générale n'est pas haussière mais neutre/sélective, ce qui interdit de basculer agressivement en mode Risk-On sans confirmation.",
+      "visionnaire": "L'allocation All-Weather actuelle (31% actions via VFV, 24,5% obligations via ZAG, 25,4% or via CGL, et 19% liquidités) est idéalement calibrée pour absorber l'environnement macroéconomique neutre et incertain. Aucune rotation n'est justifiée à ce stade."
+    },
+    "synthese": "Le régime macroéconomique demeure neutre/sélectif avec des taux obligataires élevés et une largeur de marché mitigée. L'allocation actuelle en FNB diversifiés (actions, or, obligations) protège le capital sans qu'aucun seuil de sortie ne soit touché. Le maintien de la configuration actuelle est optimal.",
+    "reasoning": "Selon les règles du mandat All-Weather Macro Rotator, un déploiement Risk-On nécessite simultanément un VIX < 20 et une tendance générale haussière (ici neutre). Inversement, un basculement défensif complet exigerait un VIX >= 22 ou une tendance baissière avérée. Les positions en portefeuille (VFV.TO, ZAG.TO, CGL.TO) sont stables, affichent des PnL latents compris entre -1,06% et +0,54% (loin des bornes de -4,0% et +4,5%), et respectent scrupuleusement la limite de pondération de 50%. En l'absence de changement de régime macroéconomique et d'inflexion technique nette, la discipline exige de conserver l'allocation actuelle."
   }
 ]
