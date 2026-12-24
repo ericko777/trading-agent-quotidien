@@ -6,21 +6,21 @@
       "total_cost_cad": 237.04,
       "opened_at": "2026-10-30 14:56:06",
       "avg_price_cad": 13.48,
-      "last_known_val_cad": 238.1
+      "last_known_val_cad": 238.62
     },
     "CGL.TO": {
       "shares": 9.140768,
       "total_cost_cad": 250.0,
       "opened_at": "2026-12-02 10:42:26",
       "avg_price_cad": 27.35,
-      "last_known_val_cad": 247.35
+      "last_known_val_cad": 248.81
     },
     "VFV.TO": {
       "shares": 1.605566,
       "total_cost_cad": 300.0,
       "opened_at": "2026-12-18 13:31:12",
       "avg_price_cad": 186.85,
-      "last_known_val_cad": 301.61
+      "last_known_val_cad": 304.09
     }
   },
   "history_valuation": [
@@ -111,6 +111,10 @@
     {
       "date": "2026-12-23 14:45:12",
       "total_value_cad": 972.2
+    },
+    {
+      "date": "2026-12-24 14:43:44",
+      "total_value_cad": 976.68
     }
   ],
   "halted": false

@@ -724,5 +724,38 @@
     },
     "synthese": "Le comité valide la conservation de TD.TO dont l'objectif de retour à la moyenne est en cours (+1.07%). Parallèlement, CSU.TO affiche une anomalie statistique rare avec un Z-Score de -1.56 et un RSI de 18.0, justifiant une entrée calibrée sous le plafond de risque.",
     "reasoning": "La ligne TD.TO progresse conformément à la stratégie avec un gain latent net de +1.07%, encore en deçà du seuil de prise de profit (+2.0% ou z_score >= +0.2) et éloignée du stop-loss (-2.5%). Du côté du flux de marché, CSU.TO déclenche formellement le signal d'achat statistique (z_score_20j <= -1.25 et rsi_14 <= 38.0). Les frais de change sont nuls (titre .TO). En respectant la contrainte stricte de 30% par position (291.06 CAD max), nous allouons 290.00 CAD à l'achat fractionné de CSU.TO."
+  },
+  {
+    "date": "2026-12-24 14:43:44",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "Calculs PnL : TD.TO affiche un gain net de +1,63% (z-score -0,29, prix 157,45$ sous SMA20 158,77$) ; CSU.TO affiche un gain net de +1,66% (z-score -0,98, prix 2818,18$ sous SMA20 2969,78$). Les deux positions approchent le seuil de take-profit (+2,00%) mais ne l'ont pas encore déclenché. Les stops à -2,5% sont sécurisés. Côté liquidités, 384,08 $CAD restent disponibles.",
+      "sceptique": "Aucun titre liquide canadien ne franchit le filtre rigoureux de survente z_score_20j <= -1,25. CGL.TO présente un RSI de 37,0 mais avec un z-score médiocre de -0,91 et un volume anémique de 0,25x, tandis que RY.TO colle à sa moyenne (z-score -0,18). Forcer un achat maintenant sur des signaux tièdes diluerait notre discipline statistique.",
+      "visionnaire": "Les deux ressorts statistiques ouverts (CSU.TO et TD.TO) délivrent exactement la convergence anticipée vers leurs moyennes 20 jours. Il n'y a aucune nouvelle anomalie flagrante justifiant d'allouer notre capital restant. La meilleure décision quantitative est de laisser courir le retour à la moyenne jusqu'à nos cibles de débouclage."
+    },
+    "synthese": "Les positions ouvertes sur TD.TO (+1,63%) et CSU.TO (+1,66%) progressent conformément au plan quantitatif vers la cible de sortie de +2,0% sans avoir encore atteint les conditions de vente. Aucun titre disponible ne présente d'anomalie statistique majeure (aucun z-score <= -1,25), commandant un maintien strict des positions.",
+    "reasoning": "Les deux positions ouvertes progressent favorablement vers leur moyenne mobile 20 jours respective : TD.TO présente un PnL latent net de +1,63% (z_score = -0,29, inférieur au seuil de take-profit de +0,2 et gain sous la cible fixe de +2,0%), tandis que CSU.TO affiche +1,66% (z_score = -0,98). Aucune condition de sortie (take-profit >= +2,0% ou z_score >= +0,2 ; stop-loss <= -2,5%) n'est matérialisée. Concernant un déploiement du cash résiduel (384,08 $CAD), aucune opportunité .TO n'offre une anomalie statistique de premier ordre (z_score <= -1,25 introuvable, volumes relatifs très faibles sur CGL.TO et RY.TO). La discipline de Simons impose l'inaction."
   }
 ]

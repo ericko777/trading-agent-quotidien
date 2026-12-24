@@ -757,5 +757,38 @@
     },
     "synthese": "Le comité convient à l'unanimité de maintenir la position sur ATD.TO dont la tendance reste saine (+3.89%). Aucun autre titre du marché ne valide l'intégralité des filtres de momentum sans tomber dans le surachat extrême.",
     "reasoning": "Vérification des critères de sortie sur ATD.TO : unrealized_pnl_net_pct = +3.89%, ni le stop (-3.5%) ni le take-profit (+6.0%) ne sont déclenchés, et le cours évolue au-dessus de la SMA20. Côté achats, SHOP.TO remplit les critères de tendance mais échoue sur le RSI (81.2 > 74), tandis que les valeurs US ne qualifient pas les seuils de compensation des frais de change. La position existante est conservée et le cash préservé."
+  },
+  {
+    "date": "2026-12-24 14:43:44",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "La position ATD.TO affiche un unrealized_pnl_net_pct de +4.44% (+13.33 CAD), sans franchir le seuil de prise de profit de +6.0% ni de stop-loss (-3.5%). Le solde de cash disponible est de 702.53 CAD. Aucun autre titre ne remplit l'intégralité des filtres mathématiques.",
+      "sceptique": "SHOP.TO présente une forte impulsion mais son RSI 14 culmine à 83.4, violant la borne maximale de 74. Les ETF indiciels VFV.TO et XEQT.TO restent sous leur SMA50 (tendance_sma20_sup_sma50 false). Les titres américains comme TSLA échouent aux filtres de momentum FX (+3.52% vs seuil de +8.0%). Tout achat ici serait indiscipliné.",
+      "visionnaire": "Bien que la dynamique de SHOP.TO soit impressionnante (+33.28% sur 20j), notre méthodologie interdit formellement d'acheter en surachat étiré. Il est optimal de laisser courir le gain sur ATD.TO et de préserver notre capital en attendant un repli sain ou une nouvelle configuration conforme."
+    },
+    "synthese": "ATD.TO poursuit sa tendance favorable avec un gain net latent de +4.44%, ne déclenchant aucune règle de sortie. Aucun nouveau candidat ne satisfait tous les critères quantitatifs d'entrée en tendance sans être en surachat excessif. Le comité opte pour le statu quo.",
+    "reasoning": "La ligne ATD.TO est en profit net de +4.44% avec un prix (88.36 CAD) au-dessus de sa SMA20 (85.25 CAD) et un momentum journalier positif (+0.67%) ; elle ne valide donc ni le stop-loss (-3.5%) ni le take-profit (+6.0% avec essoufflement). Concernant les opportunités d'achat : SHOP.TO viole le plafond de RSI (83.4 > 74), VFV.TO et XEQT.TO ont une tendance SMA20 < SMA50, DOL.TO et ZAG.TO ont une variation sur 20 jours insuffisante (< +3.0%), et les valeurs US ne remplissent pas les exigences de surperformance FX (+8.0% sur 20j et volume relatif > 1.1). La décision stricte et systématique est HOLD."
   }
 ]
