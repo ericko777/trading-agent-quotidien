@@ -1,19 +1,12 @@
 {
-  "cash_cad": 384.0792,
+  "cash_cad": 683.1983,
   "positions": {
-    "TD.TO": {
-      "shares": 1.891363,
-      "total_cost_cad": 293.01,
-      "opened_at": "2026-12-17 13:45:38",
-      "avg_price_cad": 154.92,
-      "last_known_val_cad": 297.8
-    },
     "CSU.TO": {
       "shares": 0.104608,
       "total_cost_cad": 290.0,
       "opened_at": "2026-12-23 14:45:12",
       "avg_price_cad": 2772.2545,
-      "last_known_val_cad": 294.8
+      "last_known_val_cad": 292.37
     }
   },
   "history_valuation": [
@@ -112,6 +105,10 @@
     {
       "date": "2026-12-25 14:30:41",
       "total_value_cad": 976.68
+    },
+    {
+      "date": "2026-12-30 15:30:11",
+      "total_value_cad": 975.57
     }
   ],
   "halted": false

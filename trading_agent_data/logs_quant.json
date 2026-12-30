@@ -790,5 +790,38 @@
     },
     "synthese": "Les positions ouvertes TD.TO (+1,63%) et CSU.TO (+1,66%) progressent vers leur objectif de take-profit de +2,00% sans signal de sortie. Aucun nouveau titre canadien ne présentant une anomalie statistique suffisante (z-score <= -1,25), le comité maintient l'ensemble des positions en attente disciplinée.",
     "reasoning": "Vérification des sorties : TD.TO (+1,63%) et CSU.TO (+1,66%) restent sous le seuil de take-profit (+2,00% net ou cours >= sma_20 avec z-score >= +0,2) et bien au-dessus du stop-loss (-2,50%). Vérification des entrées : Aucun titre canadien éligible hors portefeuille ne satisfait la condition stricte d'anomalie z-score_20j <= -1,25 (CGL.TO est à -0,91 et RY.TO à -0,18). CSU.TO est déjà pondéré à 30,2%, interdisant tout réinvestissement sous la règle des 30% max par actif. Le choix mathématique optimal est donc HOLD."
+  },
+  {
+    "date": "2026-12-30 15:30:11",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "SELL",
+    "ticker": "TD.TO",
+    "amount_cad": 299.12,
+    "order_executed": true,
+    "risk_engine_note": "Ordre SELL validé (PnL latent net vérifié : +2.08%).",
+    "experts": {
+      "operateur": "TD.TO affiche un PnL latent net exact de +2.08% (+6.11 CAD), avec un prix de 158.15 CAD repassé au-dessus de sa sma_20 (157.99 CAD) et un z-score à +0.04. CSU.TO reste à +0.82% de gain latent avec un z-score de -0.93. Le seuil de Take-Profit de +2.0% sur TD.TO est formellement atteint.",
+      "sceptique": "Aucune raison de conserver TD.TO : notre mandat Jim Simons est de capturer l'écart statistique et de sortir dès que le retour à la moyenne est consommé. Le titre est revenu sur sa sma_20 et dépasse l'objectif de 2.0% net. Laisser courir la position transformerait un arbitrage systématique en pari directionnel non calibré.",
+      "visionnaire": "Le trade sur TD.TO est un succès d'école : acheté en sous-évaluation, le cours a convergé sur sa moyenne mobile à 20 jours. Nous prenons nos bénéfices à +2.08%, ce qui libérera 299.12 CAD de liquidités pour attaquer prochainement des anomalies marquées comme CGL.TO (z-score -1.81, RSI 32.5)."
+    },
+    "synthese": "TD.TO a atteint la cible systématique de Take-Profit avec un PnL latent net de +2.08% et un cours ayant rallié sa SMA 20 (158.15 CAD vs 157.99 CAD). Conformément aux règles strictes de sortie, nous clôturons l'intégralité de la position pour matérialiser le gain.",
+    "reasoning": "La règle de sortie par Take-Profit stipule de vendre dès que unrealized_pnl_net_pct >= +2.0% ou que le cours a rejoint/dépassé sa sma_20 avec un gain net positif. Pour TD.TO, le gain latent net calculé est de +2.08% (+6.11 CAD) et le prix actuel (158.15 CAD) a franchi sa sma_20 (157.99 CAD). Le retour à la moyenne est complété. Nous liquidons la totalité des 1.8914 actions pour une valeur nette de 299.12 CAD."
   }
 ]

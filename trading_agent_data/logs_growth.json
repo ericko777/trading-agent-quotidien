@@ -790,5 +790,38 @@
     },
     "synthese": "Le portefeuille est idéalement positionné avec deux lignes gagnantes (ATD.TO à +4.44% et SHOP.TO à +3.28%) qui n'ont pas encore atteint la cible de prise de bénéfices (+5.0%). Aucun titre sur le marché ne valide actuellement les critères stricts de breakout CANSLIM, justifiant un maintien intégral des positions.",
     "reasoning": "Vérification des règles de sortie : ATD.TO affiche unrealized_pnl_net_pct = +4.44% et SHOP.TO = +3.28%. Les deux sont en deçà du seuil de vente de +5.0% et bien au-dessus du stop-loss de -3.5%. Toute vente serait prématurée. Vérification des règles d'entrée : aucun candidat éligible à l'achat ne remplit les critères de breakout (distance au plus haut 20 jours entre -2.0% et 0.0%, volume relatif >= 1.0 et croissance requise). De plus, les deux lignes existantes atteignent déjà la limite de 35% de pondération. La décision optimale et disciplinée est donc HOLD."
+  },
+  {
+    "date": "2026-12-30 15:30:11",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "Vérification stricte des positions : ATD.TO présente un PnL latent net de +6.23% (375.22 $CAD, soit 36.0% du portefeuille par effet d'appréciation) et SHOP.TO est à +1.39% (354.85 $CAD, 34.1%). Le cash s'élève à 311.20 $CAD. SHOP.TO ne peut en aucun cas être vendu car son gain net est sous le plancher d'arbitrage de +2.5% et son stop-loss à -3.5% n'est pas atteint.",
+      "sceptique": "Bien qu'ATD.TO dépasse le seuil de gain de +5.0% avec un RSI élevé à 72.8 et un volume relatif faible à 0.38, l'action progresse encore (+0.77% aujourd'hui, +4.09% sur 5 jours) sans signal d'essoufflement baissier. Prendre profit prématurément violerait la doctrine Druckenmiller qui consiste à laisser courir un gagnant en plein breakout. Du côté US, aucun titre ne justifie d'engager 3% de frais FX.",
+      "visionnaire": "ATD.TO frôle son plus haut à 20 jours (distance de -0.09%) et mène la tendance. Aucun nouveau candidat CANSLIM ne réunit simultanément les critères de croissance et de breakout immédiat (DOL.TO est à -3.90% de son sommet et CSU.TO/NVDA demeurent trop éloignés de leurs plus hauts). Il faut conserver nos deux leaders sans forcer de nouveau trade."
+    },
+    "synthese": "ATD.TO poursuit son élan haussier (+6.23% net) sans essoufflement technique avéré, tandis que SHOP.TO (+1.39% net) doit être conservé selon nos règles de gestion des gains. En l'absence de nouvelle cassure CANSLIM valide sur le marché, la discipline impose de maintenir le portefeuille intact.",
+    "reasoning": "L'analyse mathématique et stratégique dicte le statu quo. ATD.TO affiche un gain net de +6.23%, franchissant le palier des +5.0%, mais continue d'aligner des séances positives (+0.77% sur 1j, +4.09% sur 5j) tout près de ses sommets (-0.09%) : l'essoufflement requis pour verrouiller les profits n'est pas matérialisé. SHOP.TO est à +1.39% net, bien au-dessus du seuil de stop-loss de -3.5% et formellement protégé de toute vente prématurée (< +2.5%). Enfin, aucun titre disponible à l'achat ne remplit l'intégralité des critères quantitatifs d'entrée CANSLIM (croissance et proximité immédiate du sommet à 20j avec momentum > +2.0%). Le choix rationnel est donc HOLD."
   }
 ]
