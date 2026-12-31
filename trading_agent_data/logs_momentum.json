@@ -856,5 +856,38 @@
     },
     "synthese": "Aucun titre n'atteint l'ensemble des conditions d'achat (SHOP.TO est en surachat à RSI 75.3 et 5j insuffisant, DOL.TO manque de momentum 20j). La position ouverte ATD.TO surperforme (+6.23% net) sans signal de retournement baissier ou de ralentissement immédiat. La discipline impose le maintien du statu quo.",
     "reasoning": "Évaluation systématique des règles : 1) ATD.TO génère +6.23% de PnL latent net, mais sa variation 1j est positive (+0.77%) et son RSI (72.8) reste <= 76, n'activant pas la condition de prise de bénéfice. Le cours (89.87) est fermement au-dessus de sa SMA20 (85.74), excluant le stop-loss. 2) Côté achats potentiels, SHOP.TO échoue sur le filtre RSI (75.3 > 74) et la variation 5j (+1.46% < +1.50%). DOL.TO échoue sur la variation 20j (+1.04% < +3.00%). Tous les autres titres sont en tendance baissière (SMA20 < SMA50). Par conséquent, HOLD est l'unique action conforme au protocole."
+  },
+  {
+    "date": "2026-12-31 15:44:58",
+    "model": "gemini-3.8-flash",
+    "tickers_analyzed_count": 14,
+    "tickers_analyzed": [
+      "VFV.TO",
+      "XEQT.TO",
+      "ZAG.TO",
+      "CGL.TO",
+      "SHOP.TO",
+      "CSU.TO",
+      "RY.TO",
+      "TD.TO",
+      "ATD.TO",
+      "DOL.TO",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "TSLA"
+    ],
+    "action": "HOLD",
+    "ticker": "AUCUN",
+    "amount_cad": 0.0,
+    "order_executed": false,
+    "risk_engine_note": "Décision HOLD ou symbole hors univers.",
+    "experts": {
+      "operateur": "La position ATD.TO affiche un unrealized_pnl_net_pct de +4.23% (+12.70 CAD), ce qui se situe entre notre stop-loss (-3.5%) et notre seuil de prise de profit (+6.0%). Son poids de 30.8% respecte la limite de 35% par ligne. Du côté des liquidités, 702.53 CAD sont disponibles, mais aucun candidat n'atteint le seuil d'éligibilité FX ou les critères d'entrée.",
+      "sceptique": "Le marché est en régime baissier/défensif avec seulement 28.6% de breadth positif. SHOP.TO a une variation sur 5 jours négative (-1.10%) et un volume anémique (0.27x), invalidant tout achat immédiat. DOL.TO est passé sous sa SMA20. Aucun titre US ne justifie le péage de 3% de frais de conversion FX.",
+      "visionnaire": "Bien que SHOP.TO présente un momentum 20 jours remarquable (+24.05%), l'absence de confirmation à court terme (variation 5j requise > +1.5%) interdit l'entrée selon notre protocole multi-horizon. ATD.TO reste le meilleur véhicule en portefeuille, conservant son support au-dessus de sa SMA20."
+    },
+    "synthese": "Aucun titre de la sélection ne remplit l'ensemble des critères d'entrée quantitatifs stricts du Trend Follower, notamment en raison de la faiblesse des variations à 5 jours. La position ouverte ATD.TO progresse conformément au plan sans déclencher de signal de sortie. Le comité valide à l'unanimité le maintien des positions et des liquidités.",
+    "reasoning": "Vérification systématique des conditions : 1) ATD.TO possède un gain latent net de +4.23% (au-dessus du stop de -3.5% et sous la cible de +6.0%), avec un cours (88.18 CAD) supérieur à sa SMA20 (85.91 CAD). 2) Candidats au BUY : SHOP.TO échoue sur la variation 5j (-1.10% vs > +1.5% requis) et le volume relatif (0.27 vs requis). DOL.TO échoue sur le prix sous SMA20 (220.10 vs 221.93), son RSI (45.3) et sa variation 20j (+0.11%). ZAG.TO est sous sa SMA20 avec un RSI de 36.3. Les titres US n'ont aucun momentum positif sur 20 jours. L'inaction disciplinée (HOLD) est strictement requise."
   }
 ]

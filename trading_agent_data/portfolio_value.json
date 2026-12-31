@@ -6,21 +6,21 @@
       "total_cost_cad": 300.0,
       "opened_at": "2026-10-16 22:08:42",
       "avg_price_cad": 192.1,
-      "last_known_val_cad": 292.46
+      "last_known_val_cad": 290.43
     },
     "XEQT.TO": {
       "shares": 6.216652,
       "total_cost_cad": 277.76,
       "opened_at": "2026-11-03 15:21:35",
       "avg_price_cad": 44.68,
-      "last_known_val_cad": 275.77
+      "last_known_val_cad": 274.34
     },
     "RY.TO": {
       "shares": 1.083433,
       "total_cost_cad": 280.36,
       "opened_at": "2026-12-18 13:31:12",
       "avg_price_cad": 258.77,
-      "last_known_val_cad": 285.58
+      "last_known_val_cad": 281.35
     }
   },
   "history_valuation": [
@@ -127,6 +127,10 @@
     {
       "date": "2026-12-30 15:30:11",
       "total_value_cad": 947.88
+    },
+    {
+      "date": "2026-12-31 15:44:58",
+      "total_value_cad": 940.19
     }
   ],
   "halted": false
